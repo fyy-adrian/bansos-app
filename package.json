@@ -1,0 +1,24 @@
+{
+  "name": "bansos_app",
+  "version": "5.0.0",
+  "private": true,
+  "dependencies": {
+    "@emotion/cache": "latest",
+    "@emotion/react": "latest",
+    "@emotion/server": "latest",
+    "@emotion/styled": "latest",
+    "@mui/material": "latest",
+    "clsx": "latest",
+    "next": "latest",
+    "prop-types": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "scripts": {
+    "dev": "cross-env NODE_OPTIONS=--openssl-legacy-provider next",
+    "build": "cross-env NODE_OPTIONS=--openssl-legacy-provider next build"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0"
+  }
+}
